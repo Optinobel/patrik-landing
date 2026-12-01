@@ -5,6 +5,23 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [1.1.0] — 2026-12-01
+
+### Changed
+- Inhalte an den aktuellen Lebenslauf angeglichen: Titel, 16 Jahre IT-Erfahrung, Zielrollen, Sprachniveau
+- Zeitraum ab 2025 als Berufliche Neuausrichtung & KI-Praxis inkl. Gründungsvorhaben beschrieben
+- Pantec-Angaben präzisiert (Teamgröße, Budget, Security-Incident 2023)
+- Kennzahlen zeigen ohne JavaScript den Endwert statt 0
+- Canonical, hreflang und og:url auf plai.at umgestellt
+
+### Removed
+- Veraltete Einträge in Zertifikatsliste und Vorschau-Texten
+
+### Fixed
+- Falscher Arbeitgeber im Changelog v1.0.0
+
+---
+
 ## [1.0.0] — 2026-03-25
 
 First stable release. Full landing page live at [plai.at](https://plai.at).
@@ -26,9 +43,9 @@ First stable release. Full landing page live at [plai.at](https://plai.at).
 - HTTPS via GitHub Pages SSL
 
 ### Content
-- Experience: Stellv. IT-Leiter @ Haberkorn (2020–2024), AI Lab / Career Break (2025–heute)
+- Experience: Stellv. IT-Leiter @ Pantec Engineering AG (2011–2024), AI Lab / Career Break (2025–heute)
 - Projects: Claude MCP Ecosystem, Red Team Arsenal (incl. Patient-Test, Model Advisor)
-- Certifications: AZ-104, AI-900, MS-102, KI-Grundlagen, AI-Grundlagen
+- Certifications: AZ-104, AI-900, KI-Grundlagen, AI-Grundlagen
 - Skills: Azure, Microsoft 365, Entra ID, Intune, Defender, Copilot, OpenClaw, Claude Code u.a.
 - AI Philosophy section
 - Availability + remote preference in About section
